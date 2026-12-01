@@ -67,10 +67,10 @@ function renderAdCard(item) {
         <div class="ad-card__body">
           <div class="ad-card__top" style="display:block">
             <h2 class="ad-card__title" style="margin:0 0 1em">${escapeHtml(item.title)}</h2>
+            ${item.sold ? '<div class="ad-card__sold-anchor"><span>SOLGT</span></div>' : ''}
             <ul class="ad-card__specs" style="display:flex;flex-direction:column;gap:0;width:100%;margin:0;padding:0">${specs}</ul>
           </div>
         </div>
-        ${item.sold ? '<span class="ad-card__sold-ribbon" aria-label="Solgt">SOLGT</span>' : ''}
       </a>
     </article>
   `;
@@ -205,7 +205,7 @@ function initAdDetailPage() {
         <div class="ad-detail__info">
           <p class="ad-detail__category">${categoryLabel(item.category)}</p>
           <h1 class="ad-detail__title">${escapeHtml(item.title)}</h1>
-          ${item.sold ? '<div class="ad-detail__sold-anchor"><span>SOLGT</span></div>' : ''}
+           ${item.sold ? '<div class="ad-card__sold-anchor"><span>SOLGT</span></div>' : ''}
           <ul class="ad-detail__specs">${specs}</ul>
           ${
             highlights
