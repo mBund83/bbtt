@@ -60,7 +60,10 @@ function renderAdCard(item) {
   return `
     <article class="ad-card">
       <a class="ad-card__link" href="annonse.html?id=${encodeURIComponent(item.id)}">
-        <div class="ad-card__media">${listingImage(item)}</div>
+        <div class="ad-card__media" style="position:relative">
+          ${listingImage(item)}
+          ${item.sold ? '<span style="position:absolute;top:12px;right:12px;background:#1769aa;color:#fff;border-radius:6px;padding:7px 12px;font-weight:800;letter-spacing:1px">SOLGT</span>' : ''}
+        </div>
         <div class="ad-card__body">
           <div class="ad-card__top" style="display:block">
             <h2 class="ad-card__title" style="margin:0 0 1em">${escapeHtml(item.title)}</h2>
@@ -195,8 +198,9 @@ function initAdDetailPage() {
     const gallery = images.length ? '<img id="object-main-photo" src="'+escapeHtml(images[0])+'" alt="'+escapeHtml(item.title)+'" style="width:100%;height:auto;max-height:600px;object-fit:contain">'+(images.length>1?'<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px"><button class="btn btn--ghost" id="photo-prev" type="button">‹</button><span id="photo-count">1 / '+images.length+'</span><button class="btn btn--ghost" id="photo-next" type="button">›</button></div><div style="display:flex;overflow-x:auto;gap:8px;margin-top:12px">'+images.map((url,i)=>'<button type="button" data-photo-index="'+i+'" style="flex:0 0 72px;padding:0;border:1px solid #aaa;background:transparent"><img src="'+escapeHtml(url)+'" alt="Bilde '+(i+1)+'" style="width:72px;height:54px;object-fit:cover"></button>').join('')+'</div>':''):listingImage(item);
     root.innerHTML = `
       <div class="ad-detail__layout">
-        <div class="ad-detail__media">
+        <div class="ad-detail__media" style="position:relative">
           ${gallery}
+          ${item.sold ? '<span style="position:absolute;top:12px;right:12px;background:#1769aa;color:#fff;border-radius:6px;padding:7px 12px;font-weight:800;letter-spacing:1px">SOLGT</span>' : ''}
         </div>
         <div class="ad-detail__info">
           <p class="ad-detail__category">${categoryLabel(item.category)}</p>
