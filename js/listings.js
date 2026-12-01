@@ -62,12 +62,12 @@ function renderAdCard(item) {
       <a class="ad-card__link" href="annonse.html?id=${encodeURIComponent(item.id)}">
         <div class="ad-card__media" style="position:relative">
           ${listingImage(item)}
-
+          ${item.sold ? '<span class="ad-card__sold-badge">SOLGT</span>' : ''}
         </div>
         <div class="ad-card__body">
           <div class="ad-card__top" style="display:block">
             <h2 class="ad-card__title" style="margin:0 0 1em">${escapeHtml(item.title)}</h2>
-            ${item.sold ? '<div class="ad-card__sold-anchor"><span>SOLGT</span></div>' : ''}
+            ${item.sold ? '<span class="ad-detail__sold-badge">SOLGT</span>' : ''}
             <ul class="ad-card__specs" style="display:flex;flex-direction:column;gap:0;width:100%;margin:0;padding:0">${specs}</ul>
           </div>
         </div>
