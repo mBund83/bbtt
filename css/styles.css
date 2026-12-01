@@ -1608,3 +1608,25 @@ ol {
 .featured-callout .section__lead { margin-bottom: 0; }
 .featured-callout > .btn { flex-shrink: 0; white-space: nowrap; }
 @media (max-width: 760px) { .featured-callout { flex-direction: column; align-items: flex-start; gap: 20px; } .featured-callout > .btn { white-space: normal; } }
+
+.ad-card__link {
+  position: relative;
+}
+
+.ad-card__sold-ribbon {
+  position: absolute;
+  left: -8%;
+  bottom: 1.1rem;
+  width: 116%;
+  z-index: 3;
+  box-sizing: border-box;
+  padding: 0.55rem 0.75rem;
+  color: #fff;
+  background: #1769aa;
+  text-align: center;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  transform: rotate(7deg);
+  transform-origin: left center;
+  pointer-events: none;
+}
