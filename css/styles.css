@@ -1616,7 +1616,7 @@ ol {
 .ad-card__sold-ribbon {
   position: absolute;
   left: -8%;
-  bottom: 1.1rem;
+  bottom: 5.5rem;
   width: 116%;
   z-index: 3;
   box-sizing: border-box;
