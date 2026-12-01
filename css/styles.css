@@ -1630,3 +1630,10 @@ ol {
   transform-origin: left center;
   pointer-events: none;
 }
+
+@media (max-width: 960px) {
+  .ad-card__sold-ribbon {
+    top: calc(12rem + 3.3rem);
+    bottom: auto;
+  }
+}
