@@ -1610,25 +1610,24 @@ ol {
 @media (max-width: 760px) { .featured-callout { flex-direction: column; align-items: flex-start; gap: 20px; } .featured-callout > .btn { white-space: normal; } }
 
 
-.ad-card__sold-anchor {
+
+.ad-card__media,
+.ad-detail__media {
   position: relative;
-  height: 0;
-  z-index: 3;
 }
 
-.ad-card__sold-anchor span {
+.ad-card__sold-badge,
+.ad-detail__sold-badge {
   position: absolute;
-  left: -1.1rem;
-  top: 0.9rem;
-  width: calc(100% + 2.2rem);
-  box-sizing: border-box;
-  padding: 0.55rem 0.75rem;
+  top: 0.8rem;
+  right: 0.8rem;
+  z-index: 4;
+  padding: 0.45rem 0.8rem;
+  border-radius: 0.4rem;
   color: #fff;
   background: #1769aa;
-  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.24);
+  font-size: 0.82rem;
   font-weight: 800;
-  letter-spacing: 0.14em;
-  transform: rotate(14deg);
-  transform-origin: left center;
-  pointer-events: none;
+  letter-spacing: 0.1em;
 }
