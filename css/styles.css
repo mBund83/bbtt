@@ -1609,16 +1609,18 @@ ol {
 .featured-callout > .btn { flex-shrink: 0; white-space: nowrap; }
 @media (max-width: 760px) { .featured-callout { flex-direction: column; align-items: flex-start; gap: 20px; } .featured-callout > .btn { white-space: normal; } }
 
-.ad-card__link {
+
+.ad-card__sold-anchor {
   position: relative;
+  height: 0;
+  z-index: 3;
 }
 
-.ad-card__sold-ribbon {
+.ad-card__sold-anchor span {
   position: absolute;
-  left: -8%;
-  bottom: 5.5rem;
-  width: 116%;
-  z-index: 3;
+  left: -1.1rem;
+  top: 0.9rem;
+  width: calc(100% + 2.2rem);
   box-sizing: border-box;
   padding: 0.55rem 0.75rem;
   color: #fff;
@@ -1626,37 +1628,7 @@ ol {
   text-align: center;
   font-weight: 800;
   letter-spacing: 0.14em;
-  transform: rotate(7deg);
-  transform-origin: left center;
-  pointer-events: none;
-}
-
-@media (max-width: 960px) {
-  .ad-card__sold-ribbon {
-    top: calc(12rem + 3.3rem);
-    bottom: auto;
-  }
-}
-
-.ad-detail__sold-anchor {
-  position: relative;
-  height: 0;
-  z-index: 3;
-}
-
-.ad-detail__sold-anchor span {
-  position: absolute;
-  left: -8%;
-  top: 1.8rem;
-  width: 116%;
-  box-sizing: border-box;
-  padding: 0.6rem 0.75rem;
-  color: #fff;
-  background: #1769aa;
-  text-align: center;
-  font-weight: 800;
-  letter-spacing: 0.14em;
-  transform: rotate(7deg);
+  transform: rotate(14deg);
   transform-origin: left center;
   pointer-events: none;
 }
