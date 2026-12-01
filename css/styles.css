@@ -1637,3 +1637,26 @@ ol {
     bottom: auto;
   }
 }
+
+.ad-detail__sold-anchor {
+  position: relative;
+  height: 0;
+  z-index: 3;
+}
+
+.ad-detail__sold-anchor span {
+  position: absolute;
+  left: -8%;
+  top: 1.8rem;
+  width: 116%;
+  box-sizing: border-box;
+  padding: 0.6rem 0.75rem;
+  color: #fff;
+  background: #1769aa;
+  text-align: center;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  transform: rotate(7deg);
+  transform-origin: left center;
+  pointer-events: none;
+}
