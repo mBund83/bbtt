@@ -201,11 +201,11 @@ function initAdDetailPage() {
       <div class="ad-detail__layout">
         <div class="ad-detail__media" style="position:relative">
           ${gallery}
-          ${item.sold ? '<span style="position:absolute;top:12px;right:12px;background:#1769aa;color:#fff;border-radius:6px;padding:7px 12px;font-weight:800;letter-spacing:1px">SOLGT</span>' : ''}
         </div>
         <div class="ad-detail__info">
           <p class="ad-detail__category">${categoryLabel(item.category)}</p>
           <h1 class="ad-detail__title">${escapeHtml(item.title)}</h1>
+          ${item.sold ? '<div class="ad-detail__sold-anchor"><span>SOLGT</span></div>' : ''}
           <ul class="ad-detail__specs">${specs}</ul>
           ${
             highlights
